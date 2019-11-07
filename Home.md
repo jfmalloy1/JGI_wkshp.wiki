@@ -7,6 +7,7 @@
 The pfams that do not classify into a EC bin will be ignored.
 
 ## Actual Data Processing
+0.5. Sanity check - total number of "ase"'s match EC classification
 1. Pick genomes/metagenomes
 * 5 complete, well-annotated, and covered genomes from each domain in a variety of environments
 * 10 metagenomes
